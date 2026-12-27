@@ -9,15 +9,12 @@ export class MailService {
   constructor() {
     this.transporter = nodemailer.createTransport({
       host: config.smtp.host,
-      port: 465,
-      secure: true,
+      port: Number(config.smtp.port),
+      secure: Number(config.smtp.port) === 465,
       auth: {
         user: config.smtp.user,
         pass: config.smtp.pass,
-      },
-      tls: {
-        rejectUnauthorized: false,
-      },
+      }
     });
   }
 

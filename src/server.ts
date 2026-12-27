@@ -3,7 +3,7 @@ import { config } from './config/env.config';
 import { mailService } from './modules/mail/mail.service';
 
 mailService.resetPassword(
-  'test@example.com',
+  String(process.env.SENT_TO),
   'https://example.com/reset-password',
 );
 

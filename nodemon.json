@@ -1,6 +1,9 @@
 {
-  "watch": ["dist"],
-  "ext": "js",
+  "watch": [
+    "dist",
+    "src/modules/mail/templates"
+  ],
+  "ext": "js,hbs",
   "ignore": ["node_modules"],
   "exec": "node dist/server.js"
 }
